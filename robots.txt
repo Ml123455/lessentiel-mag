@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ml123455.github.io/lessentiel-mag/sitemap.xml
